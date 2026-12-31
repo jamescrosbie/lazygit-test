@@ -7,3 +7,7 @@ def greet(name: str = "James"):
 
 def shout(name: str):
     return greet(name).upper()
+
+
+def wave(name: str):
+    return f"👋 {name}"
