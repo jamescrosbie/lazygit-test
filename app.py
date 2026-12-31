@@ -2,7 +2,7 @@
 
 
 def greet(name: str = "James"):
-    return f"Hello {name}"
+    return f"Hi {name}"
 
 
 def shout(name: str):
